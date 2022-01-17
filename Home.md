@@ -6,7 +6,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 **Lectures**
 
-* **[Before week 1](): Info.** Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.
+* **[Before week 1: Info](https://nbviewer.org/github/suneman/socialdata2022/blob/main/lectures/How_To_Take_This_Class.ipynb).** Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.
 
 * **[Before week 1](): Python BootCamp.** Python is the key tool we use in this class. If you don't feel 100% ready this notebook offers a quick refresher course. You will learn about installing python, about `Jupyter notebooks`. By the end of this thing, you'll know enough to get going with the course.
 
