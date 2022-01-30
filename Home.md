@@ -16,5 +16,9 @@ Assignments will be posted here!
 
     * Reading I: [This `pandas` Tutorial](https://pandas.pydata.org/pandas-docs/stable/user_guide/10min.html). Just work through the examples in your own Jupyter Notebook.
 
+* **[Week 1: Introduction.](https://nbviewer.org/github/suneman/socialdata2022/blob/main/lectures/Week1.ipynb)** This week is all about getting started. It's a light load, since we want everyone to get a good start, especially if you're not a Python Ninja, just yet. Thus, there's room for prep, making sure you're all on top of Python, etc. You can also see the file [here on github](https://github.com/suneman/socialdata2022/blob/main/lectures/Week1.ipynb), but the videos won't display properly.
+
+    * Reading: We'll be looking into crime patterns. Take a look at [this article](https://www.science.org/content/article/can-predictive-policing-prevent-crime-it-happens) from Science Magazine to get a bit deeper sense of the topic.
+
 
 
