@@ -23,9 +23,9 @@ Assignments will be posted here!
 
 * **[Before week 2: Info on Assignments and Final Project](https://github.com/suneman/socialdata2022/blob/main/lectures/Assignments_And_Final_Project.ipynb)**. Here's a quick informational video on how we run the assignments and the final project. 
 
-* **[Week 2: Let the data science begin.]** Ok. So now that everyone's up to speed with Python and Pandas, we'll start with a little intro on data visualization while continuing the analysis of the data that we downloaded last week. You'll learn that just calculating simple distributions (and conditional distributions) can teach you A LOT about a dataset. But that's not it. We'll also get creative with plotting GPS data. So LOTS to do today. No time for reading :) And if the notebook isn't rendering for some reason, you can always access it [here]()
+* **[Week 2: Let the data science begin.]()** Ok. So now that everyone's up to speed with Python and Pandas, we'll start with a little intro on data visualization while continuing the analysis of the data that we downloaded last week. You'll learn that just calculating simple distributions (and conditional distributions) can teach you A LOT about a dataset. But that's not it. We'll also get creative with plotting GPS data. So LOTS to do today. No time for reading :) And if the notebook isn't rendering for some reason, you can always access it [here]()
 
-Reading: No reading this week. Just fun with coding.
+    * Reading: No reading this week. Just fun with coding.
 
 
 
