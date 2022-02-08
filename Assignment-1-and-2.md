@@ -23,11 +23,12 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 >double check that your file renders correctly once you've uploaded it to http://peergrade.io/ (you will be able to do this as part of the >upload procedure). Remember that you'll be annoyed to get bad evaluations because no-one could see your plots.
 
 * Remember that the Notebook should be anonymous, so don't include your name and student ID.
+* When submitting your assignment via Peergrade, **remember to list all group members and use their DTU email** (not personal one).
 * To help us navigate the Notebook, it's a good idea to repeat the question you're answering.
 * Try to control the length of your notebook. While grading, we look at how you prioritize material and express yourself clearly and succinctly.
 * Read the text carefully - make sure you understand the question. And make sure that you answer all sub-questions, etc. (It's easy to miss something, so be thorough).
-* Do not solve all exercises in a single code cell. Split your code according to the questions
-* The notebook is designed to contain your code, so do include it. But do keep it short & neat (minimize long outputs, etc)
-* Format your plots properly. Axes must be labeled, make sure there's text explaining the figure, etc.
-* Make sure that you use references when they're needed and follow academic standards.
-* Be precise, write as objectively as possible - if you make an observation, support it with data.
+* Do not solve all exercises in a single code cell. Split your code according to the questions/sub-questions.
+* The notebook is designed to contain your code, so do include it. But do keep it short & neat (minimize long outputs, do not print unnecessary outputs, etc.)
+* Format your plots properly. **Axes must be labeled**, make sure there's text explaining the figure, etc.
+* Make sure that you **use references** when they're needed and follow academic standards.
+* Be precise, write as objectively as possible - if you make an observation, support it with data and theory.
