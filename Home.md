@@ -27,3 +27,7 @@ Assignments will be posted here!
     
     * Reading: No reading this week. Just fun with coding.
     * **Note.** We are having *issues* with rendering notebooks with *nbviewer*: please, access and download the notebook [here](https://github.com/suneman/socialdata2022/blob/main/lectures/Week2.ipynb)
+
+* [Week 3: Plotting single variable data.](https://github.com/suneman/socialdata2022/blob/main/lectures/Week3.ipynb) This week we go deeper with the dataviz lectures. We'll also start reading independently and learn about the many different ways you can visualize just a single variable.
+
+    * Reading: Data Analysis with Open Source Tools Chapter 2. To find the text, you will need to go to DTU Learn. It's under "Course content" → "Content" → "Lecture 3 reading".
