@@ -8,7 +8,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 You are going to use Peergrade to submit your assignments and review others. Join the class peergrade by going on www.peergrade.io/join and type in the class code **Z2CNEB**
 
-**N.B.** Make sure you read the **[assignment guidelines]()**
+**N.B.** Make sure you read the **[assignment guidelines](https://github.com/suneman/socialdata2022/wiki/Assignment-1-and-2)**
 
 **Assignment 1:** https://github.com/suneman/socialdata2022/blob/main/assignments/Assignment1.ipynb 
 
