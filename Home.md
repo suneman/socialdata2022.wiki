@@ -40,3 +40,7 @@ You are going to use Peergrade to submit your assignments and review others. Joi
 
     * Reading I. Read through the following tutorial How to: Folium for maps, heatmaps & time data. Get it **[here](https://www.kaggle.com/daveianhickey/how-to-folium-for-maps-heatmaps-time-data)**
     * Reading II (Optional) There are also some nice tricks in Spatial Visualizations and Analysis in Python with Folium. Read it **[here](https://towardsdatascience.com/data-101s-spatial-visualizations-and-analysis-in-python-with-folium-39730da2adf)** if you'd like, otherwise it should be safe to skip: 
+
+* **Before Week 5:** Week 5 will be posted later than usual this time around. However, you can start preparing the class by reading Chapter 3 from DAOST. 
+
+    * Reading: Data Analysis with Open Source Tools Chapter 3. To find the text, you will need to go to DTU Learn. It's under "Course content" → "Content" → "Lecture 5 reading".
