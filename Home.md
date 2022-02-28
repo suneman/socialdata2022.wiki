@@ -45,7 +45,7 @@ You are going to use Peergrade to submit your assignments and review others. Joi
 
     * Reading: Data Analysis with Open Source Tools Chapter 3. To find the text, you will need to go to DTU Learn. It's under "Course content" → "Content" → "Lecture 5 reading".
 
-* [Week 5: More plotting, linear regression.](https://github.com/suneman/socialdata2022/blob/main/lectures/Week5.ipynb) This lecture features more lecturing and a short intro to machine learning that we will need during next week! We get into exploring data with two variables, something which we have read about (see blow). Then we do logarithmic plots and have lots of fun with linear regression, its associated math, and sklearn.
+* **[Week 5: More plotting, linear regression.](https://github.com/suneman/socialdata2022/blob/main/lectures/Week5.ipynb)** This lecture features more lecturing and a short intro to machine learning that we will need during next week! We get into exploring data with two variables, something which we have read about (see blow). Then we do logarithmic plots and have lots of fun with linear regression, its associated math, and sklearn.
 
     * Reading: DAOST Chapter 3. To find the text, you will need to go to DTU Learn. It's under "Course content" → "Content" → "Lecture 5 reading".
 
