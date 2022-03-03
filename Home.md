@@ -49,3 +49,7 @@ You are going to use Peergrade to submit your assignments and review others. Joi
 
     * Reading: DAOST Chapter 3. To find the text, you will need to go to DTU Learn. It's under "Course content" → "Content" → "Lecture 5 reading".
 
+* **Before Week 6:** Reading takes time, and I am a slow reader as maybe some of you! Next week we are going to continue our introduction to machine learning and to have all of you ready for the awesome work I need you to read a couple of chapters from "Data Science from Scratch". Make sure to read it before class so you can spend the time during the lecture on exercises and additional material.  
+
+    * Reading: Data Science from Scratch Chapter 11 (Intro to machine learning) and 17 (Decision trees). To find the text, you will need to go to DTU Learn. It's under "Course content" → "Content" → "Lecture 6 reading".
+
