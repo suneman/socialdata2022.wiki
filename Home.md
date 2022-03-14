@@ -56,3 +56,7 @@ You are going to use Peergrade to submit your assignments and review others. Joi
 * **[Week 6: More Machine Learning.](https://github.com/suneman/socialdata2022/blob/main/lectures/Week6.ipynb)** Today we continue working with machine learning and together with some more fundamentals we will also have an introduction on Decision Trees. We will then put everything to practice and make predictions on crimes. In particular, we are going to explore a new dataset to predict criminal recidivism!
 
     * Reading: In addition to the before Week 6 reading, I have added a lot of additional material for those of you who crave it. I highly recommend to go through the fantastic visual explanation of decision trees.
+
+* **[Week 7: Interactive data Viz and  ML Bias.](https://github.com/suneman/socialdata2022/blob/main/lectures/Week7.ipynb)** Today we explore more in depth the new dataset on criminal recidivism by using interactive visualizations with Bokeh! We then study bias in Machine Learning find out if the model we built from week 6 is biased and try to correct it to enhance our model fairness. 
+
+   * A big thank to Germans, our own fairness & bias expert 😊
