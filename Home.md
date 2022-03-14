@@ -59,4 +59,4 @@ You are going to use Peergrade to submit your assignments and review others. Joi
 
 * **[Week 7: Interactive data Viz and  ML Bias.](https://github.com/suneman/socialdata2022/blob/main/lectures/Week7.ipynb)** Today we explore more in depth the new dataset on criminal recidivism by using interactive visualizations with Bokeh! We then study bias in Machine Learning find out if the model we built from week 6 is biased and try to correct it to enhance our model fairness. 
 
-   * A big thank to Germans, our own fairness & bias expert 😊
+   * Big thanks to Germans, our own fairness & bias expert 😊
