@@ -4,6 +4,8 @@ This page contains information about the final project.
 
 The point of the Project Assignments is to try out the skills you've learned in the course on your own dataset.
 
+[Here](https://www.youtube.com/watch?v=l8yah1L-mh0) a video from Sune that summarize some of the concepts for the Final Project. Make sure to watch it and to carefully read the guidelines below!
+
 ### City Data
 
 Previously, I've limited the projects to be about city data, and I still think that's a great choice of data source to work on. However, this year we are going to set an extra constraint: your application should be green! It should be related to an environmental topic so that if you'd like to try you could also submit an abstract to the [Green Challenge](https://groendyst.dtu.dk/english/About) (Go and check it out). 
