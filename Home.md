@@ -64,3 +64,5 @@ You are going to use Peergrade to submit your assignments and review others. Joi
 * **Before Week 8.** Next week we are going to talk about explanatory data visualization and narratives. Please, read this paper before class so you will be up to speed and use class time for exercises, questions, feedbacks etc.
 
    * Reading: [Narrative Visualization: Telling Stories with Data](http://vis.stanford.edu/files/2010-Narrative-InfoVis.pdf) by Edward Segel and Jeffrey
+
+* **[Week 8 Explanatory & Narrative Visualization.](https://github.com/suneman/socialdata2022/blob/main/lectures/Week8.ipynb)** Today you will focus on explanatory visualizations and how to create a story out of the awesome exploratory data analysis you have done in the previous weeks! You will first have an introduction to explanatory visualizations and then will focus on creating 3 main visualizations that will explain the analysis and results on the criminal recidivism case-study. These visualizations will be the backbone of a story that you'll write to explain this case-study to the general public!
