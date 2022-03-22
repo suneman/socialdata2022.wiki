@@ -12,6 +12,8 @@ You are going to use Peergrade to submit your assignments and review others. Joi
 
 **Assignment 1:** https://github.com/suneman/socialdata2022/blob/main/assignments/Assignment1.ipynb 
 
+**Assignment 2:** https://github.com/suneman/socialdata2022/blob/main/assignments/Assignment2.ipynb (I will send you a secret id for the contributions later today. See the Assignment for more info.)
+
 ## Lectures
 
 * **[Before week 1: Info.](https://nbviewer.org/github/suneman/socialdata2022/blob/main/lectures/How_To_Take_This_Class.ipynb)** Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures.
