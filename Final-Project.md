@@ -8,13 +8,7 @@ The point of the Project Assignments is to try out the skills you've learned in 
 
 ### This year topic
 
-This year I am going to set one constraint on your project: your application should be green! It should be related to an environmental topic so that if you'd like to try you could also submit an abstract to the [Green Challenge](https://groendyst.dtu.dk/english/About) (Go and check it out). There are many topics related to Climate Change, Environmental issues, and Sustainability, so you should have enough to choose from. Here, a few ideas of data sources you can look into (I have not used any of this data myself so carefully explore them if you think they might be interesting starting points):
-
-* IPCC data https://www.ipcc.ch/data/
-* Climate Data Dashboard https://climate.esa.int/en/odp/#/dashboard
-* Weather data sources discussion (with links) https://opendata.stackexchange.com/questions/10154/sources-of-weather-data
-* Marine Pollution in Queensland (there are other data types too) https://www.data.qld.gov.au/dataset/marine-oil-spills-data 
-* More in the city data below!
+This year I am going to set one constraint on your project: your application should be green! It should be related to an environmental topic so that if you'd like to try you could also submit an abstract to the [Green Challenge](https://groendyst.dtu.dk/english/About) (Go and check it out). There are many topics related to Climate Change, Environmental issues, and Sustainability, so you should have enough to choose from. 
 
 * **Note:** you can use multiple data sources in your project.
 
@@ -58,7 +52,7 @@ The first part of the final project is an **1 minute movie**, which should quick
     * What are other properties? (What is the date range? Is it geo-data?, then a quick plot of locations, etc.)
     * Show the fundamental aspects of the data (similar to the work we did on SF crime data for week 3)
 
-But other than that, there are no constraints. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class. [Here]() you can find links to the videos from last year!
+But other than that, there are no constraints. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class. [Here](https://github.com/suneman/socialdata2022/wiki/Video-examples-from-previous-years) you can find links to the videos from last year!
 
 Important: The maximum length is **1 minute**, so you will need to be disciplined & speedy about what you put in there. **Movies longer than 1 minute will be stopped at the 1 minute mark!**
 
