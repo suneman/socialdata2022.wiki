@@ -6,11 +6,19 @@ The point of the Project Assignments is to try out the skills you've learned in 
 
 [Here](https://www.youtube.com/watch?v=l8yah1L-mh0) a video from Sune that summarize some of the concepts for the Final Project. Make sure to watch it and to carefully read the guidelines below!
 
-### City Data
+### This year topic
 
-Previously, I've limited the projects to be about city data, and I still think that's a great choice of data source to work on. However, this year we are going to set an extra constraint: your application should be green! It should be related to an environmental topic so that if you'd like to try you could also submit an abstract to the [Green Challenge](https://groendyst.dtu.dk/english/About) (Go and check it out). 
+This year I am going to set one constraint on your project: your application should be green! It should be related to an environmental topic so that if you'd like to try you could also submit an abstract to the [Green Challenge](https://groendyst.dtu.dk/english/About) (Go and check it out). There are many topics related to Climate Change, Environmental issues, and Sustainability, so you should have enough to choose from. Here, a few ideas of data sources you can look into (I have not used any of this data myself so carefully explore them if you think they might be interesting starting points):
 
-Here, are some city datasets you can check out (some of them have environmental data):
+* IPCC data https://www.ipcc.ch/data/
+* Climate Data Dashboard https://climate.esa.int/en/odp/#/dashboard
+* Weather data sources discussion (with links) https://opendata.stackexchange.com/questions/10154/sources-of-weather-data
+* Marine Pollution in Queensland (there are other data types too) https://www.data.qld.gov.au/dataset/marine-oil-spills-data 
+* More in the city data below!
+
+* **Note:** you can use multiple data sources in your project.
+
+In previous versions of the class, I've limited the projects to be about city data. I still think that's a great choice of data source to work on if it fits in your idea. So I link below some city datasets you can check out **(some of them have environmental data too)**:
 
 * New York City https://nycopendata.socrata.com
 * San Francisco https://data.sfgov.org
@@ -24,7 +32,9 @@ For inspiration for what to do with data like this, I recommend you sit down and
 
 **Check out [this podcast](https://datastori.es/66-iquantnyc/) for inspiration.** It's a 40 minute listen, but well worth your time. After listening to this I predict that you'll be brimming with ideas for what to start working on. (Or at least have an idea of where to get started).
 
-**Summary of Overview:** The overall idea is to take a deep dive into some aspect of a city/environmental dataset and try to understand that data using the tools you've learned in this class. Once you understand the data, you should tell the story of what you've found on your own website using visualizations, with Bokeh and whichever other tools you need. 
+### Summary Overview
+
+The overall idea is to take a deep dive into some aspect of a city/environmental dataset and try to understand that data using the tools you've learned in this class. Once you understand the data, you should tell the story of what you've found on your own website using visualizations, with Bokeh and whichever other tools you need. 
 
 So it's not just cool data viz, it's:
 
@@ -48,7 +58,7 @@ The first part of the final project is an **1 minute movie**, which should quick
     * What are other properties? (What is the date range? Is it geo-data?, then a quick plot of locations, etc.)
     * Show the fundamental aspects of the data (similar to the work we did on SF crime data for week 3)
 
-But other than that, there are no constraints. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class.
+But other than that, there are no constraints. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class. [Here]() you can find links to the videos from last year!
 
 Important: The maximum length is **1 minute**, so you will need to be disciplined & speedy about what you put in there. **Movies longer than 1 minute will be stopped at the 1 minute mark!**
 
