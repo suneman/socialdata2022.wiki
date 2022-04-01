@@ -8,7 +8,7 @@ The point of the Project Assignments is to try out the skills you've learned in 
 
 ### This year topic
 
-This year I am going to set one constraint on your project: your application should be green! It should be related to an environmental topic so that if you'd like to try you could also submit an abstract to the [Green Challenge](https://groendyst.dtu.dk/english/About) (Go and check it out). There are many topics related to Climate Change, Environmental issues, and Sustainability, so you should have enough to choose from. 
+This year I am going to set one constraint on your project: your application should be green! It should be related to an environmental topic so that if you'd like to try you could also submit an abstract to the [Green Challenge](https://groendyst.dtu.dk/english/About) (Go and check it out). There are many topics related to Climate Change, Environmental issues, and Sustainability, so you should have enough to choose from. However, keep in mind that this course is about Social Data, so if you choose to look at temperature, weather, etc. should be in relation to some social activities (what is the impact of temperature on X?, how does weather change behavior Y?, etc.).
 
 * **Note:** you can use multiple data sources in your project.
 
