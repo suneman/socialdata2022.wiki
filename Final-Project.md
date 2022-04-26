@@ -76,6 +76,8 @@ The idea is that you can create much more complex, dynamic and interactive analy
 
 The main point of the website is to present your idea/analyses to the world in a way that showcases your use of what you've learned in class. The website should be self-contained and tell the story without the need for the details in the explainer notebook (the purpose of the explainer notebook is to provide additional details for interested/scientific readers).
 
+**[Here](https://github.com/suneman/socialdata2022/blob/main/files/WebsiteTutorial.ipynb)**, you can find a tutorial to create a website with Hugo and GitHub Pages!
+
 #### More on the explainer notebook
 
 The notebook should contain your analysis and code. Please structure it into the following sections
