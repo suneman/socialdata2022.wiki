@@ -95,8 +95,8 @@ The notebook should contain your analysis and code. Please structure it into the
 
 3. **Data Analysis*.*
 
-*Describe your data analysis and explain what you've learned about the dataset.
-*If relevant, talk about your machine-learning.
+* Describe your data analysis and explain what you've learned about the dataset.
+* If relevant, talk about your machine-learning.
 
 4. **Genre.** 
 
