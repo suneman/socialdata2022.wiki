@@ -16,7 +16,7 @@ You are going to use Peergrade to submit your assignments and review others. Joi
 **Assignment 2:** https://github.com/suneman/socialdata2022/blob/main/assignments/Assignment2.ipynb (I will send you a secret id for the contributions later today. See the Assignment for more info.)
 * **[Assignment 2 evaluations](https://github.com/suneman/socialdata2022/blob/main/files/A2_group_evaluations_anonym.pdf)** are out!
 
-** Project Assignment B:**
+**Project Assignment B:**
 * **[Project Assignment B evaluations](https://github.com/suneman/socialdata2022/blob/main/files/PAB_group_evaluations_anonym.pdf)** are out!
 
 ## Lectures
